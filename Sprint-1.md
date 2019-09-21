@@ -1,0 +1,3 @@
+* En tant que **Caisse**, nous voulons pouvoir **récupérer le référentiel produit au magasin** sous format Json via l'API "magasin/api/products", et les **sauvegarder** dans notre base de données. Il faut cliquer sur le bouton “_mettre à jour le référentiel produit_", puis nous afficherons un exemple de produits. 
+**Bonus: scheduler** le rafraîchissement du référentiel (une fois par jour)
+* En tant que **Caisse**, nous voulons pouvoir **récupérer une liste d'articles** (achats du client), les **identifier** dans notre base de données et en **calculer le prix total**
